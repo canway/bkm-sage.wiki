@@ -1,5 +1,5 @@
 ```
-Usage: ./bkm-sage bkmonitorbeat-check-overall [OPTIONS]
+Usage: bkm-sage bkmonitorbeat-check-overall [OPTIONS]
 
   bkmonitorbeat-check-overall 指令将会对现网的 bkmonitorbeat
   进行快速检测，检测内容包括进程、通信文件以及现网日志内容。
