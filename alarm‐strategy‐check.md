@@ -1,4 +1,4 @@
-指令输出
+## 指令输出
 
 ```bash
 Usage: bkm-sage alarm-strategy-check [OPTIONS]
