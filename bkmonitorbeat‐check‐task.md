@@ -1,3 +1,4 @@
+```bash
 Usage: bkm-sage bkmonitorbeat-check-task [OPTIONS]
 
   运行 bkmonitorbeat-check-task 指令将会生成配置文件副本并且拉起现网 bkmonitorbeat
@@ -22,3 +23,4 @@ Options:
   --binary TEXT     「选填」  现网机器 bkmonitorbeat 可执行文件的路径，默认为
                     '/usr/local/gse2_paas3_dev/plugins/bin/bkmonitorbeat'
   --help            Show this message and exit.
+```
