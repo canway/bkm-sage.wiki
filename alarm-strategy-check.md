@@ -1,6 +1,6 @@
 
 ```bash
-Usage: bkm-sage alarm-strategy-check [OPTIONS]
+Usage: bkm alarm-strategy-check [OPTIONS]
 
   返回数据分为以下几类：
       - Basic info on strategy
@@ -19,9 +19,9 @@ Usage: bkm-sage alarm-strategy-check [OPTIONS]
   detect handle
       - 检测出的异常点数量，注意的是，在 detect pull 和 detect handle 之间输出的是检测异常点过程中输出的内容
       
-  
+  
   使用例子:
-      ./bkm-sage alarm-strategy-check alarm-strategy-check -s=123 --from=1653056280 --until=1653056280 --filter=bk_host_id:2,bk_cloud_id=0 --max=5
+      ./bkm-sage alarm-strategy-check -s=123 --from=1653056280 --until=1653056280 --filter=bk_host_id:2,bk_cloud_id=0 --max=5
 
 Options:
   --max INTEGER  「选填」 最大显示 detect debug 数据的数量，不填默认显示 10条

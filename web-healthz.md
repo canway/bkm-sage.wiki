@@ -1,5 +1,6 @@
+
 ```bash
-Usage: bkm-sage web-healthz [OPTIONS]
+Usage: bkm web-healthz [OPTIONS]
 
   将对默认模块进行检查：
       - Mysql Healthz
@@ -41,7 +42,7 @@ Usage: bkm-sage web-healthz [OPTIONS]
       - 检测下发到每台 ping server 机器的Ping目标数量是否超出限制；
       - 检测实时监控topic消息是否堆积；
       
-  
+  
   使用例子:
       ./bkm-sage web-healthz -t -transfer -wild -es
 
