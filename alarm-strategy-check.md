@@ -29,5 +29,4 @@ Options:
   --until TEXT   「选填」 数据拉取时间范围结束点，不填默认最近五分钟，例子：1653056280
   --from TEXT    「选填」 数据拉取时间范围起始点，不填默认最近五分钟，例子：1653056040
   -s TEXT        「必填」 需要检查的策略ID  [required]
-  --help         Show this message and exit.
 ```
