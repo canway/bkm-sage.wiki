@@ -47,9 +47,10 @@ Usage: bkm web-healthz [OPTIONS]
       ./bkm-sage web-healthz -t -transfer -wild -es
 
 Options:
-  -wild TEXT      「选填」 运行 nodeman wild subscription 检查
-  -transfer TEXT  「选填」 运行 transfer 检查, 注意: 此项检查将耗时1分钟以上
-  -es TEXT        「选填」 运行 elasticsearch 深入检查
-  -t TEXT         「选填」 检查后尝试自动修复问题
-  --help          Show this message and exit.
+  -wild      「选填」 运行 nodeman wild subscription 检查
+  -transfer  「选填」 运行 transfer 检查, 注意: 此项检查将耗时1分钟以上
+  -es        「选填」 运行 elasticsearch 深入检查
+  -t         「选填」 检查后尝试自动修复问题
+  -kube      「选填」 是否为 kubernetes 环境
+  --help     Show this message and exit.
 ```
